@@ -7,13 +7,15 @@ Almost all the jumps are relative, not absolute
 ```
 E59F1010
 E5910000
+E20000FF
 E35000A0
 AA000001
 E12FFF1E
-04000206 : This is just data
+4000006 : This is just data
 
 ldr r1, [pc, #0x10]
 ldr r0, [r1]
+# Missing
 cmp r0, #0xa0
 bge #0x1c
 bx lr
